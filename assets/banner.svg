@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Hybrid Stack — we build working software for small teams">
+  <title>Hybrid Stack</title>
+  <rect x="0" y="0" width="1200" height="300" fill="#14243A"/>
+  <rect x="0" y="292" width="1200" height="8" fill="#185FA5"/>
+
+  <g transform="translate(80 98) scale(0.203)">
+    <rect x="0" y="0" width="512" height="512" rx="112" fill="#1E3450"/>
+    <rect x="124" y="132" width="96" height="248" rx="12" fill="#FFFFFF"/>
+    <rect x="292" y="132" width="96" height="248" rx="12" fill="#FFFFFF"/>
+    <rect x="220" y="176" width="72" height="40" fill="#FFFFFF"/>
+    <rect x="220" y="236" width="72" height="40" fill="#5B9BD5"/>
+    <rect x="220" y="296" width="72" height="40" fill="#FFFFFF"/>
+  </g>
+
+  <text x="230" y="158" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="42" font-weight="600" letter-spacing="9" fill="#FFFFFF">HYBRID STACK</text>
+  <text x="232" y="200" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="20" font-weight="400" fill="#A8C4DE">We build working software for small teams.</text>
+
+  <g opacity="0.12">
+    <rect x="920" y="104" width="200" height="22" rx="6" fill="#FFFFFF"/>
+    <rect x="920" y="139" width="200" height="22" rx="6" fill="#FFFFFF"/>
+    <rect x="920" y="174" width="132" height="22" rx="6" fill="#FFFFFF"/>
+  </g>
+</svg>
