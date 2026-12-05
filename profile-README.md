@@ -9,7 +9,7 @@
 A senior, AI-native studio for founder-led businesses that need a shipped product, not a roadmap.
 
 [![Website](https://img.shields.io/badge/Website-hybridstack.dpdns.org-185FA5?style=flat-square)](https://hybridstack.dpdns.org)
-[![Repositories](https://img.shields.io/badge/Repositories-9-14243A?style=flat-square&logo=github)](https://github.com/HybridStack?tab=repositories)
+[![GitHub](https://img.shields.io/badge/GitHub-HybridStack-14243A?style=flat-square&logo=github)](https://github.com/HybridStack?tab=repositories)
 [![Email](https://img.shields.io/badge/Email-hello%40hybridstack.dpdns.org-14243A?style=flat-square&logo=maildotru)](mailto:hello@hybridstack.dpdns.org)
 
 </div>
@@ -21,6 +21,8 @@ A senior, AI-native studio for founder-led businesses that need a shipped produc
 Small teams rarely need a bigger engineering department. They need a shorter path from idea to something they can use. Hybrid Stack takes on a small number of engagements at a time and sees each one through — architecture, interface, backend, deployment and handover.
 
 The person who scopes your project is the person who writes the code.
+
+**Start with [WhisperForge](https://github.com/HybridStack/whisperforge-app)** — our largest build, and the clearest picture of how we work.
 
 | Capability | What it covers |
 | :--- | :--- |
@@ -54,9 +56,7 @@ These are our own products, built the same way we build for clients. Every capab
 
 ### Work with us
 
-Building something and need it shipped? Tell us what you need built — we will tell you what it takes, what it costs, and whether we are the right studio for it.
-
-**[hello@hybridstack.dpdns.org](mailto:hello@hybridstack.dpdns.org)** · **[hybridstack.dpdns.org](https://hybridstack.dpdns.org)**
+Building something and need it shipped? Write to us — we will tell you what it takes, what it costs, and whether we are the right studio for it.
 
 <div align="center">
 <br />
