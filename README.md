@@ -9,7 +9,7 @@
 A senior, AI-native studio for founder-led businesses that need a shipped product, not a roadmap.
 
 [![Website](https://img.shields.io/badge/Website-hybridstack.dpdns.org-185FA5?style=flat-square)](https://hybridstack.dpdns.org)
-[![Repositories](https://img.shields.io/badge/Repositories-9-14243A?style=flat-square&logo=github)](https://github.com/HybridStack?tab=repositories)
+[![GitHub](https://img.shields.io/badge/GitHub-HybridStack-14243A?style=flat-square&logo=github)](https://github.com/HybridStack?tab=repositories)
 [![Email](https://img.shields.io/badge/Email-hello%40hybridstack.dpdns.org-14243A?style=flat-square&logo=maildotru)](mailto:hello@hybridstack.dpdns.org)
 
 </div>
@@ -21,6 +21,8 @@ A senior, AI-native studio for founder-led businesses that need a shipped produc
 Small teams rarely need a bigger engineering department. They need a shorter path from idea to something they can use. Hybrid Stack takes on a small number of engagements at a time and sees each one through — architecture, interface, backend, deployment and handover.
 
 The person who scopes your project is the person who writes the code.
+
+**Start with [WhisperForge](https://github.com/HybridStack/whisperforge-app)** — our largest build, and the clearest picture of how we work.
 
 | Capability | What it covers |
 | :--- | :--- |
@@ -46,21 +48,9 @@ These are our own products, built the same way we build for clients. Every capab
 
 ### Stack we actually run in production
 
-<p>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
-<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-<img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-</p>
-<p>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-<img src="https://img.shields.io/badge/Fly.io-24175B?style=flat-square&logo=flydotio&logoColor=white" alt="Fly.io" />
-<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
-<img src="https://img.shields.io/badge/GitHub%20Pages-222222?style=flat-square&logo=githubpages&logoColor=white" alt="GitHub Pages" />
-<img src="https://img.shields.io/badge/React%20Native-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React Native" />
-</p>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Fly.io](https://img.shields.io/badge/Fly.io-24175B?style=flat-square&logo=flydotio&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=flat-square&logo=githubpages&logoColor=white) ![React Native](https://img.shields.io/badge/React%20Native-61DAFB?style=flat-square&logo=react&logoColor=black)
 
 ---
 
