@@ -56,9 +56,7 @@ These are our own products, built the same way we build for clients. Every capab
 
 ### Work with us
 
-Building something and need it shipped? Tell us what you need built — we will tell you what it takes, what it costs, and whether we are the right studio for it.
-
-**[hello@hybridstack.dpdns.org](mailto:hello@hybridstack.dpdns.org)** · **[hybridstack.dpdns.org](https://hybridstack.dpdns.org)**
+Building something and need it shipped? Write to us — we will tell you what it takes, what it costs, and whether we are the right studio for it.
 
 <div align="center">
 <br />
